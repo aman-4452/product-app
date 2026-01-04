@@ -1,0 +1,91 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f6f8;
+  padding: 20px;
+}
+
+h2 {
+  margin-bottom: 20px;
+}
+
+.container {
+  display: flex;
+  gap: 20px;
+  flex-wrap: nowrap; 
+}
+
+.form-box {
+  width: 40%;
+  background: white;
+  padding: 15px;
+  border-radius: 5px;
+}
+
+.list-box {
+  width: 60%;
+  background: white;
+  padding: 15px;
+  border-radius: 5px;
+}
+
+input, textarea, button {
+  padding: 8px;
+  margin-bottom: 8px;
+  box-sizing: border-box;
+}
+
+input, textarea {
+  width: 100%;
+}
+
+button {
+  background: #007bff;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+button:hover {
+  opacity: 0.9;
+}
+
+.delete {
+  background: red;
+  margin-top: 5px;
+}
+
+
+.top-bar {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.top-bar input {
+  flex: 1;
+  min-width: 0;
+}
+
+.top-bar button {
+  flex-shrink: 0; 
+}
+
+.card-view {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 10px;
+}
+
+.list-view .card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.card {
+  border: 1px solid #ddd;
+  padding: 10px;
+  border-radius: 5px;
+  background: #fafafa;
+}
